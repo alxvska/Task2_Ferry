@@ -1,0 +1,54 @@
+2026-01-12 14:58:34 [main] INFO  ferry.app.Main - Программа запущена
+2026-01-12 14:58:34 [main] INFO  ferry.app.Main - Загружено машин: 5
+2026-01-12 14:58:34 [pool-2-thread-1] INFO  ferry.service.CarTask - Car#1 (LIGHT) начал движение к парому
+2026-01-12 14:58:34 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Паром создан: maxArea=10, maxWeight=5000
+2026-01-12 14:58:34 [pool-2-thread-1] INFO  ferry.service.Dispatcher - Диспетчер создан
+2026-01-12 14:58:34 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) встал в очередь
+2026-01-12 14:58:34 [pool-2-thread-2] INFO  ferry.service.CarTask - Car#2 (TRUCK) начал движение к парому
+2026-01-12 14:58:34 [pool-2-thread-2] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) встал в очередь
+2026-01-12 14:58:34 [pool-2-thread-3] INFO  ferry.service.CarTask - Car#3 (LIGHT) начал движение к парому
+2026-01-12 14:58:34 [pool-2-thread-3] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) встал в очередь
+2026-01-12 14:58:35 [pool-2-thread-4] INFO  ferry.service.CarTask - Car#4 (TRUCK) начал движение к парому
+2026-01-12 14:58:35 [pool-2-thread-4] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) встал в очередь
+2026-01-12 14:58:35 [pool-2-thread-1] INFO  ferry.service.CarTask - Car#5 (LIGHT) начал движение к парому
+2026-01-12 14:58:35 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) встал в очередь
+2026-01-12 14:58:35 [Thread-0] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) заехал на паром
+2026-01-12 14:58:35 [Thread-0] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) заехал на паром
+2026-01-12 14:58:35 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 14:58:37 [Thread-0] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) съехал с парома
+2026-01-12 14:58:37 [Thread-0] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) съехал с парома
+2026-01-12 14:58:37 [Thread-0] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) заехал на паром
+2026-01-12 14:58:37 [Thread-0] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) заехал на паром
+2026-01-12 14:58:37 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 14:58:39 [Thread-0] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) съехал с парома
+2026-01-12 14:58:39 [Thread-0] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) съехал с парома
+2026-01-12 14:58:39 [Thread-0] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) заехал на паром
+2026-01-12 14:58:39 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 14:58:41 [Thread-0] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) съехал с парома
+2026-01-12 15:06:04 [main] INFO  ferry.app.Main - Программа запущена
+2026-01-12 15:06:04 [main] INFO  ferry.app.Main - Загружено машин: 5
+2026-01-12 15:06:04 [pool-2-thread-1] INFO  ferry.service.CarTask - Car#1 (LIGHT) начал движение к парому
+2026-01-12 15:06:04 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Паром создан: maxArea=10, maxWeight=5000
+2026-01-12 15:06:04 [pool-2-thread-1] INFO  ferry.service.Dispatcher - Диспетчер создан
+2026-01-12 15:06:04 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) встал в очередь
+2026-01-12 15:06:04 [pool-2-thread-2] INFO  ferry.service.CarTask - Car#2 (TRUCK) начал движение к парому
+2026-01-12 15:06:04 [pool-2-thread-2] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) встал в очередь
+2026-01-12 15:06:05 [pool-2-thread-3] INFO  ferry.service.CarTask - Car#3 (LIGHT) начал движение к парому
+2026-01-12 15:06:05 [pool-2-thread-3] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) встал в очередь
+2026-01-12 15:06:05 [pool-2-thread-4] INFO  ferry.service.CarTask - Car#4 (TRUCK) начал движение к парому
+2026-01-12 15:06:05 [pool-2-thread-4] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) встал в очередь
+2026-01-12 15:06:05 [pool-2-thread-1] INFO  ferry.service.CarTask - Car#5 (LIGHT) начал движение к парому
+2026-01-12 15:06:05 [pool-2-thread-1] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) встал в очередь
+2026-01-12 15:06:06 [Thread-0] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) заехал на паром
+2026-01-12 15:06:06 [Thread-0] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) заехал на паром
+2026-01-12 15:06:06 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 15:06:08 [Thread-0] INFO  ferry.ferry.Ferry - Car#1 (LIGHT) съехал с парома
+2026-01-12 15:06:08 [Thread-0] INFO  ferry.ferry.Ferry - Car#2 (TRUCK) съехал с парома
+2026-01-12 15:06:08 [Thread-0] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) заехал на паром
+2026-01-12 15:06:08 [Thread-0] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) заехал на паром
+2026-01-12 15:06:08 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 15:06:10 [Thread-0] INFO  ferry.ferry.Ferry - Car#3 (LIGHT) съехал с парома
+2026-01-12 15:06:10 [Thread-0] INFO  ferry.ferry.Ferry - Car#4 (TRUCK) съехал с парома
+2026-01-12 15:06:10 [Thread-0] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) заехал на паром
+2026-01-12 15:06:10 [Thread-0] INFO  ferry.ferry.state.MovingState - Паром плывет на другой берег...
+2026-01-12 15:06:12 [Thread-0] INFO  ferry.ferry.Ferry - Car#5 (LIGHT) съехал с парома
